@@ -10,7 +10,6 @@ A Django-based analytics platform for exploring Formula 1 data, performance tren
 - User profiles and customizable avatars
 - Responsive, user-focused interface
 
-## Screenshot
 
 ![Apexlytics dashboard](f1/static/images/Screenshot%202026-08-11%20224224.png)
 
